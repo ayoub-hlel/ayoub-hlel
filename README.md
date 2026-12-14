@@ -12,8 +12,6 @@ Passionate about building all sorts of things. My shipping schedule? Let's just 
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo" />
 <img width="12" />
-<img src="https://skillicons.dev/icons?i=php" height="60" alt="php logo" />
-<img width="12" />
 <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo" />
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo" />
@@ -25,24 +23,16 @@ Passionate about building all sorts of things. My shipping schedule? Let's just 
 <img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="nodejs logo" />
 </div>
 <div align="center">
-<img src="https://skillicons.dev/icons?i=pytorch" height="60" alt="pytorch logo" />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=firebase" height="60" alt="firebase logo" />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=vercel" height="60" alt="vercel logo" />
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=docker" height="60" alt="docker logo" />
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=git" height="60" alt="git logo" />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=github" height="60" alt="github logo" />
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=linux" height="60" alt="linux logo" />
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=nixos" height="60" alt="nixos logo" />
 </div>
 <div align="center">
-<img src="https://skillicons.dev/icons?i=arduino" height="60" alt="arduino logo" />
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=raspberrypi" height="60" alt="raspberry pi logo" />
 <img width="12" />
