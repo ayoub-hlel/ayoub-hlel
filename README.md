@@ -39,11 +39,7 @@ Passionate about building all sorts of things. My shipping schedule? Let's just 
 <img width="12" />
 <img src="https://skillicons.dev/icons?i=linux" height="60" alt="linux logo" />
 <img width="12" />
-<img src="https://skillicons.dev/icons?i=arch" height="60" alt="arch linux logo" />
-<img width="12" />
 <img src="https://skillicons.dev/icons?i=nixos" height="60" alt="nixos logo" />
-<img width="12" />
-<img src="https://skillicons.dev/icons?i=debian" height="60" alt="debian logo" />
 </div>
 <div align="center">
 <img src="https://skillicons.dev/icons?i=arduino" height="60" alt="arduino logo" />
